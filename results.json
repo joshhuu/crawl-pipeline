@@ -1,0 +1,24 @@
+[
+  {
+    "domain": "infynd.com",
+    "company_name": "InFynd",
+    "description": "Brings together verified data, automated outreach, and real-time reporting to help revenue teams work smarter.",
+    "email": "marketing@infynd.com",
+    "phone": "+44 3338 980725",
+    "address": "Lily Hill House, Lily Hill Road, Bracknell, England",
+    "postcode": "RG12 2SJ",
+    "time_taken": "15.85s",
+    "timestamp": "2026-03-20 09:24:05"
+  },
+  {
+    "domain": "klodev.com",
+    "company_name": "Klodev",
+    "description": "We specialize in AI and cloud solutions, offering expertise in AWS, Azure, SQL, and NoSQL. Our remote staffing solutions are tailored to meet your unique business needs, ensuring agility, speed, and scalability.",
+    "email": "support@klodev.com",
+    "phone": "+91 80561 58581",
+    "address": "B-11 caledon square, Avinashi Rd, Peelamedu, Coimbatore, Tamil Nadu 641004 (India)",
+    "postcode": "641004",
+    "time_taken": "9.35s",
+    "timestamp": "2026-03-20 09:25:02"
+  }
+]

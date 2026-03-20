@@ -1,0 +1,35 @@
+[
+  {
+    "domain": "infynd.com",
+    "address": "Lily Hill House, Lily Hill Road",
+    "city": "Bracknell",
+    "postcode": "RG12 2SJ",
+    "country": "England",
+    "pages_crawled": 1,
+    "time_taken": "10.87s",
+    "status": "found",
+    "timestamp": "2026-03-20 10:55:07"
+  },
+  {
+    "domain": "easternpremix.com.au",
+    "address": null,
+    "city": null,
+    "postcode": null,
+    "country": null,
+    "pages_crawled": 10,
+    "time_taken": "15.8s",
+    "status": "not_found",
+    "timestamp": "2026-03-20 10:56:45"
+  },
+  {
+    "domain": "easternpremix.com.au",
+    "address": null,
+    "city": null,
+    "postcode": null,
+    "country": null,
+    "pages_crawled": 10,
+    "time_taken": "14.21s",
+    "status": "not_found",
+    "timestamp": "2026-03-20 10:59:44"
+  }
+]
